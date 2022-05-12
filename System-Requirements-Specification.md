@@ -52,3 +52,6 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 
 # 7. Trace-ability Matrix
 ![Trace-ability Matrix](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/TraceabilityMatrix.png)
+
+# 8. User Stories
+![User Stories](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/User%20Stories.png)
