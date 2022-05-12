@@ -45,6 +45,7 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 - The Tutor_Me app shall be receiving a large number of request daily. To which have to be processed and stored and in the database, in a matter of seconds.
 - The Tutor_Me feature will be sending notifications to students within seconds.
 - The database should be normalised to prevent redundant data and improve performance.
+- The app should be intuitive to use so that users can focus on the tutoring rather than the usage of the app
 
 
 # 7. Trace-ability Matrix
