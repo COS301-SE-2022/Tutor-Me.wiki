@@ -55,3 +55,21 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 
 # 8. User Stories
 ![User Stories](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/User%20Stories.png)
+
+# 9. System Constraints
+- Open-source software
+- Windows/Linux/MacOS for development 
+- Android app must receive highest priority
+
+# 10. System Design
+- Cross platform mobile app for Android and iOS
+- A backend to handle mobile app requests
+- A database for persistent storage and access of data. 
+- API integration with external services 
+
+# 11. Technology Specifications
+- Flutter/Dart for cross-platform mobile app development 
+- Latest stable .NET Core version for backend implementation and to cater for a microservices architecture 
+- Microsoft SQL Server for the database
+
+
