@@ -1,5 +1,5 @@
 ![Group Project](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/Group_Photo%5B1%5D.jpg)
-#  Kudakwashe Christine Chivunga - u19068752 - bottom left corner (Team Lead And API Engineer Lead)
+#  [Kudakwashe Christine Chivunga](https://github.com/Kuda214) - u19068752 - bottom left corner (Team Lead And API Engineer Lead)
 - LinkedIn:  <a href="https://linkedin.com/in/kudakwashe-christine-chivunga-7862981b5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kudakwashe-christine-chivunga-7862981b5" height="30" width="40" /></a>
 
 I am a self-motivated individual who has worked on multiple projects as a Business analyst(BA) as well as Project manager, both including university of Pretoria projects as well as other company projects. These roles have allowed me to lead teams into successful completion of working systems that are well documented, easy to revisit, maintain and deliver. Alongside these roles I have worked on multiple object oriented systems, web applications and mobile applications. I am proficient in the following technologies:
