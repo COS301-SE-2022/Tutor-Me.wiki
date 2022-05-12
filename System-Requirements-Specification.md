@@ -34,12 +34,10 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 - FR5: The system will allow users(Tutees,Tutors) to edit their profiles, this includes uploading their profile pictures , adding a short description about themselves.
 - FR6: The system will not allow users to befriend each other or search for their peers. This is to allow students to openly reach out for help without feeling like someone is watching them. 
 
-# 4. Service Contracts
-
-# 5. Class Diagram
+# 4. Class Diagram
 ![UseCaseDiagram](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/Tutor%20Me.png)
 
-# 6. Quality Requirements
+# 5. Quality Requirements
 - The Tutor_Me app must be able to process and store multiple requests over the whole system.
 - The Tutor_Me app must be able to handle these multiple request simultaneously.
 - The Tutor_Me app should be able to keep everyone's private data confidential
@@ -50,24 +48,24 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 - The app should be intuitive to use so that users can focus on the tutoring rather than the usage of the app
 
 
-# 7. Trace-ability Matrix
+# 6. Trace-ability Matrix
 ![Trace-ability Matrix](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/TraceabilityMatrix.png)
 
-# 8. User Stories
+# 7. User Stories
 ![User Stories](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/User%20Stories.png)
 
-# 9. System Constraints
+# 8. System Constraints
 - Open-source software
 - Windows/Linux/MacOS for development 
 - Android app must receive highest priority
 
-# 10. System Design
+# 9. System Design
 - Cross platform mobile app for Android and iOS
 - A backend to handle mobile app requests
 - A database for persistent storage and access of data. 
 - API integration with external services 
 
-# 11. Technology Specifications
+# 10. Technology Specifications
 - Flutter/Dart for cross-platform mobile app development 
 - Latest stable .NET Core version for backend implementation and to cater for a microservices architecture 
 - Microsoft SQL Server for the database
