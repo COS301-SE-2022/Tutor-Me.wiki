@@ -13,3 +13,21 @@ This project focuses on providing a platform to ease the process of:
 - Sending and receiving notifications when Tutor is found,
 - Video calling functionality in-app to allow students to virtually meet,
 - After implementing these core functionalities of this project, we would start looking at additional functionalities like filtering tutors by gender to enable students to choose someone that they are comfortable with. We would also look into implementing a dark mode of the app for users that prefer it over light mode. The project will be implemented as a cross platform mobile app for Android and iOS.
+
+# 2. User Characteristics:
+The different users that will be using the system are the following:
+- Tutor - This group of users will be able to login/ register as a Tutor (A student at the university that wants to teach and/or mentor other students specific modules). They will also be able to register the modules that they are willing to tutor for at the university and mention their price. They do this by filling in a form that asks for their student number, Name, Surname, Module, mark obtained for the module and price/hr. They should be able to see the list of tutees that they are responsible for. They should be an option to chat to them, video call them, start a group chat 
+-Tutee - This group of users are students who are enrolled in an Institution and require a mentor or tutor in specific subjects/modules. This group will be able to login/register, upload relevant documents/ submit relevant information for validation. They will then be able to scout for potential tutors, by looking at the tutors attributes, such as their age, gender and transcript/module marks, rating and price. They will be able to request tutoring from the chosen tutor candidates and interact further with the tutor in the form of chat messages and or video calling. Tutees will not be able to communicate further with the tutor if the request was rejected. 
+
+A student can both be a tutor and a tutee but will need to register twice as different roles. This is to allow for security within the system. Certain things can only be seen by certain users.
+
+### Use Case Diagram
+![UseCaseDiagram](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/useCaseCapstone.png)
+
+# 3.Functional Requirements
+- FR1: The system will allow tutors to register and login students who want to be tutors or tutees. A user who wants to be both a tutor and tutee will need to register twice.
+- FR2: The system will allow tutees to request for tutoring from tutors.
+- FR3: The system will allow tutors to accept or reject tutee requests.
+- FR4: The system will allow tutors and tutees who are linked to communicate via chat messages and or video calling functionalities.
+- FR5: The system will allow users(Tutees,Tutors) to edit their profiles, this includes uploading their profile pictures , adding a short description about themselves.
+- FR6: The system will not allow users to befriend each other or search for their peers. This is to allow students to openly reach out for help without feeling like someone is watching them. 
