@@ -16,6 +16,21 @@ I am a self-motivated individual who has worked on multiple projects as a Busine
 
 
 #  Farai Quintin Chivunga - u19068710 - bottom right corner
+Farai - I am comfortable with Java, C++, javascript, typescript and python. I have worked with Angular and NestJS and have a good understanding of Developer operations. I have fundamental knowledge in Databases, Object Oriented programming, Data Structures and algorithms. I am a hardworker and I am able to learn new technologies quickly. I am a team player with excellent communication skills. A shortcoming of mine that I realized is that I tend to spend a lot of time trying to figure something out, yet when I consult a friend about the problem, they might solve the problem in double quick time (maybe because they have experienced the problem before or they have a fresh perspective on the problem). In the future, I have made it a mission to put my pride aside when I am dealing with a problem and ask my colleagues. This should save me a lot of time.
+
+
 #  Simphiwe Evidence Ndlovu - u19027372 - top left
+Good with research, experienced tester and has great knowledge with DevOps. Experienced in design patterns, object-oriented programming; developing, testing, and debugging code; designing interfaces and administering systems and networks. Quickly learn new technologies; successful working in both team and self-directed settings.
+Skills.
+-Flutter/Dart
+- Python
+- C++
+- Java
+-HTML
+- CSS
+-Javascript
+- typescript
+- Angular
+
 #  Thabo Eric Maduna - u19116498 - top centre
 #  Musa Besmond Mabasa - u18265163 - top right
