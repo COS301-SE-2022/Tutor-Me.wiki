@@ -73,7 +73,7 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 # 11. Feasibility Study
 The TutorMe application is required to be completed in less than a year. The main aim of this application is to provide a platform in which tutees can find tutors that attend the same institution for specific modules online. We are following a more agile methodology approach to implementing this application. The desire for quality of the feature and understanding the process is the main aim of the team.
 
-##Risks: 
+## Risks: 
 - Running out of time and feature not implemented 
 - Bug ridden feature implemented 
 - Incoherent design for following group 
@@ -81,7 +81,7 @@ The TutorMe application is required to be completed in less than a year. The mai
 - Feature is poorly designed 
 - Insecure feature 
 
-##Considerations:
+## Considerations:
 - Time constraint of team’s other commitments with university 
 - Quality constraint of expectations from project owners 
 - Learning constraint of software engineering process
