@@ -26,11 +26,28 @@ Skills.
 - Python
 - C++
 - Java
--HTML
+- HTML
 - CSS
--Javascript
+- Javascript
 - typescript
 - Angular
 
 #  Thabo Eric Maduna - u19116498 - top centre
+I am good experience with backend programming, research on algorithms also can work on NestJS with Typescript/javascript, etc.Through my year here at the University of Pretoria I haven also gathered basic knowledge on database and frontend programming technologies which will come in handy for this project. I am able to adapt to new technologies and languages I enjoy acquiring new skills since the world of software development is huge and you can never know too much, this may be considered as my shortcoming since learning a lot of things at the same time causes one to confuse different languages but it’s nothing a little research can’t solve when using a certain language or technology.
+
 #  Musa Besmond Mabasa - u18265163 - top right
+I am determined and I have a drive to build and create software systems since I believe that software systems are the backbone of the economy and the general public. I believe I have a well balanced knowledge of backend development and front-end development, this includes designing of interfaces and server management and development. I have vast knowledge in design patterns, and I have worked using the proposed methodology in a previous project. I am good at finding solutions to proposed problems and debugging code.
+
+## My skills include:
+- C++
+- Java
+- JavaScript
+- Typescript
+- HTML
+- CSS
+- Python
+
+- Angular
+- Ionic
+- Nodejs
+- Nestjs
