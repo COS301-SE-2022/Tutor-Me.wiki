@@ -14,6 +14,7 @@ I am a self-motivated individual who has worked on multiple projects as a Busine
 - Java
 - Graph QL
 - MySQL and MongoDB
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kuda214&theme=radical)
 
 #  Farai Quintin Chivunga - u19068710 - bottom right corner (Developer Operations Lead)
@@ -42,6 +43,7 @@ Skills.
 - LinkedIn:  <a href="https://linkedin.com/in/thabo-maduna" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="thabo-maduna" height="30" width="40" /></a>
 
 I am good experience with backend programming, research on algorithms also can work on NestJS with Typescript/javascript, etc.Through my year here at the University of Pretoria I haven also gathered basic knowledge on database and frontend programming technologies which will come in handy for this project. I am able to adapt to new technologies and languages I enjoy acquiring new skills since the world of software development is huge and you can never know too much, this may be considered as my shortcoming since learning a lot of things at the same time causes one to confuse different languages but it’s nothing a little research can’t solve when using a certain language or technology.
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MadunaThabo&theme=cobalt)
 
 #  Musa Besmond Mabasa - u18265163 - top right (UI/UX Engineer Lead)
@@ -62,4 +64,5 @@ I am determined and I have a drive to build and create software systems since I 
 - Ionic
 - Nodejs
 - Nestjs
+
  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Musa-Mabasa&theme=synthwave)
