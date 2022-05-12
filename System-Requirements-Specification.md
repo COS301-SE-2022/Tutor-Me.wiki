@@ -38,6 +38,13 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 ![UseCaseDiagram](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/Tutor%20Me.png)
 
 # 6. Quality Requirements
+- The Tutor_Me app must be able to process and store multiple requests over the whole system.
+- The Tutor_Me app must be able to handle these multiple request simultaneously.
+- A scalable database management system, as the system, will be dealing with a large number of users.
+- The Tutor_Me app shall be receiving a large number of request daily. To which have to be processed and stored and in the database, in a matter of seconds.
+- The Tutor_Me feature will be sending notifications to students within seconds.
+- The database should be normalised to prevent redundant data and improve performance.
+
 
 # 7. Trace-ability Matrix
 
