@@ -24,10 +24,20 @@ A student can both be a tutor and a tutee but will need to register twice as dif
 ### Use Case Diagram
 ![UseCaseDiagram](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/useCaseCapstone.png)
 
-# 3.Functional Requirements
+# 3. Functional Requirements
 - FR1: The system will allow tutors to register and login students who want to be tutors or tutees. A user who wants to be both a tutor and tutee will need to register twice.
 - FR2: The system will allow tutees to request for tutoring from tutors.
 - FR3: The system will allow tutors to accept or reject tutee requests.
 - FR4: The system will allow tutors and tutees who are linked to communicate via chat messages and or video calling functionalities.
 - FR5: The system will allow users(Tutees,Tutors) to edit their profiles, this includes uploading their profile pictures , adding a short description about themselves.
 - FR6: The system will not allow users to befriend each other or search for their peers. This is to allow students to openly reach out for help without feeling like someone is watching them. 
+
+# 4. Service Contracts
+
+# 5. Class Diagram
+![UseCaseDiagram](https://github.com/COS301-SE-2022/Tutor-ME/blob/develop/assets/Pictures/Tutor%20Me.png)
+
+# 6. Quality Requirements
+
+# 7. Trace-ability Matrix
+
