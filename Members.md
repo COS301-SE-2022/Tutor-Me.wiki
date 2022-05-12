@@ -39,6 +39,8 @@ Skills.
 - typescript
 - Angular
 
+ ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SimphiweNdlovu&theme=gruvbox)
+
 #  [Thabo Eric Maduna](https://github.com/MadunaThabo) - u19116498 - top centre (Service Engineer Lead)
 - LinkedIn:  <a href="https://linkedin.com/in/thabo-maduna" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="thabo-maduna" height="30" width="40" /></a>
 
