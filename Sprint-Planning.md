@@ -19,7 +19,7 @@ For Sprint 1, this is what each member did and what they plan on completing in s
 ## 1. Kudakwashe Chivunga 
 > > > I broke the communication barrier between the team and project owners as well as team and lectures.
 > > > I collaborated with designer in designing and implementing the user interfaces. We used Figma.
-> > > I documented and assisted the Service engineer in implementing an API .
+> > > I documented and assisted in the designing of the API .
 
 I plan on working hand in hand with the service engineer in implementing a working API.
 
