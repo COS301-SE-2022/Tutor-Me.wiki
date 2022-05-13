@@ -86,3 +86,15 @@ The TutorMe application is required to be completed in less than a year. The mai
 - Quality constraint of expectations from project owners 
 - Learning constraint of software engineering process
 
+## Acceptance Criteria
+
+The system should be able to register and login a user as either a tutor or a tutee.
+The system should be able to allow tutee select gender and age preferences, to enable the application to suggest potential tutors.
+The system should be able to allow both the tutee and tutor edit their profiles details.
+The system should be able to allow tutees add modules they need tutoring for.
+The system should be able to allow tutors add modules they would like tot tutor other students.
+The system should be able to cater for both dark and light theme lovers.
+The system should be able to allow the tutor start a video call inorder to teach students who need help with the same modules.
+The system should be able to allow for a one-one chat functionality between tutees and tutors.
+The system should be able to allow for many connections to take place at the same time.
+ 
