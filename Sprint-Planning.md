@@ -1,4 +1,4 @@
-Sprint planning Doc[Sprint Planning.pdf](https://github.com/COS301-SE-2022/Tutor-ME/files/8683404/Sprint.Planning.pdf)
+Sprint planning Doc [Sprint Planning.pdf](https://github.com/COS301-SE-2022/Tutor-ME/files/8683404/Sprint.Planning.pdf)
 
 
 # 1. Sprint 1 Update:
@@ -17,6 +17,11 @@ Sprint 1 was scheduled from the 28th of April to the 13th of May. We managed to 
 For Sprint 1, this is what each member did and what they plan on completing in sprint 2:
 
 ## 1. Kudakwashe Chivunga 
+> > > I broke the communication barrier between the team and project owners as well as team and lectures.
+> > > I collaborated with designer in designing and implementing the user interfaces. We used Figma.
+> > > I documented and assisted the Service engineer in implementing an API .
+
+I plan on working hand in hand with the service engineer in implementing a working API.
 
 ## 2. Musa Mabasa
 
