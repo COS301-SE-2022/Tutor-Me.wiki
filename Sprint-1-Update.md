@@ -24,5 +24,5 @@ For Sprint 1, this is what each member did and what they plan on completing in s
 ## 5. Thabo Maduna
 
 I was responsible for designing the Web API and providing an inteface to connect to the temporary .NetCore built in database. The API was implemented in C#
-###Plan For Sprint 2
+> > #### Plan For Sprint 2
 I am planning to create other APIs for the tutees and modules databases and linking it to the service layer of the project
