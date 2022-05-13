@@ -1,7 +1,7 @@
-Sprint planning Doc [Sprint Planning.pdf](https://github.com/COS301-SE-2022/Tutor-ME/files/8683404/Sprint.Planning.pdf)
+# 1. Sprint planning Doc [Sprint Planning.pdf](https://github.com/COS301-SE-2022/Tutor-ME/files/8683404/Sprint.Planning.pdf)
 
 
-# 1. Sprint 1 Update:
+# 2. Sprint 1 Update:
 
 ## Duration - 2 weeks
 
