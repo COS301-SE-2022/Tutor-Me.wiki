@@ -30,7 +30,7 @@ builder: (BuildContext context) => TutorProfilePageView(
                 location: tutorList[i].getLocation,
                 gender: tutorList[i].getInstitution) 
 ```
-## 4.UI Styling
+## 5.UI Styling
 - All our apps color themes will all be stored in in one “colorpallete.dart” file for ease of change of theme.
 
 
