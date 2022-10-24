@@ -1,5 +1,4 @@
 ## [Recorded Demo - Our application and Admin](https://drive.google.com/file/d/1GozxohuBHADH-jY3qYO_WgjtCS1Eem54/view?usp=sharing)
-[Project Presentation-SlideShow]
 
 ## [Project SlideShow](https://docs.google.com/presentation/d/1SX_fPg6vFKqzz9LyEcKcd8vFQJZxI2InK473ovRID7k/edit?usp=sharing)
 
