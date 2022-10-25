@@ -2,6 +2,6 @@
 
 ## [Project SlideShow](https://docs.google.com/presentation/d/1SX_fPg6vFKqzz9LyEcKcd8vFQJZxI2InK473ovRID7k/edit?usp=sharing)
 
-## [Video Advertisement] (https://drive.google.com/file/d/1FywyqU3FuvC6rJPi3RLvuCAtholPyDxJ/view?usp=sharing)
+## [Video Advertisement](https://drive.google.com/file/d/1FywyqU3FuvC6rJPi3RLvuCAtholPyDxJ/view?usp=sharing)
 
 ## [Contribution To Development] ()
