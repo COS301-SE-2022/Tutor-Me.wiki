@@ -4,6 +4,6 @@
 
 ## [Video Advertisement](https://drive.google.com/file/d/1nvvxQZPHYELFXzvg2Hx4_AkCmbmLwfbX/view?usp=sharing)
 
-## [The Team] (https://drive.google.com/file/d/1foyPTU6EBEkJKBLCiwRrkTPghe4-pH8O/view?usp=sharing)
+## [The Team](https://drive.google.com/file/d/1foyPTU6EBEkJKBLCiwRrkTPghe4-pH8O/view?usp=sharing)
 
 ## [Contribution To Development] ()
